@@ -117,19 +117,6 @@ python main.py --save outputs/my-drawing.png
 
 If `--save` is not specified, drawings are stored at `outputs/drawing.png`.
 
-## Project Structure
-
-```text
-VAC/
-├── main.py                 # Application entry point and event loop
-├── config.py               # Canvas dimensions and HSV defaults
-├── requirements.txt        # Python dependencies
-├── README.md               # Project documentation
-├── docs/
-│   └── images/             # Images extracted from the project report
-├── .gitignore              # Files excluded from version control
-└── outputs/                # Saved drawings
-```
 
 ## Screenshots
 
