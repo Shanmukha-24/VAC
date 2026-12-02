@@ -138,7 +138,7 @@ VAC/
 The application creates separate paint and tracking windows with clear, blue, green, red, and yellow controls.
 
 <p align="center">
-  <img src="docs/images/canvas-window.png" alt="Canvas window creation" width="850">
+  <img src="docs/images/canvas-window.png" alt="Canvas window creation" width="500">
 </p>
 
 ### Object Detection
@@ -146,7 +146,7 @@ The application creates separate paint and tracking windows with clear, blue, gr
 The selected blue object is detected by the webcam and represented by the marker overlay.
 
 <p align="center">
-  <img src="docs/images/marker-detection.png" alt="Colored object detection" width="850">
+  <img src="docs/images/marker-detection.png" alt="Colored object detection" width="500">
 </p>
 
 ### Drawing on the Canvas
@@ -154,7 +154,7 @@ The selected blue object is detected by the webcam and represented by the marker
 Marker movement is captured and displayed in the paint window.
 
 <p align="center">
-  <img src="docs/images/drawing-on-canvas.png" alt="Drawing on the virtual canvas" width="850">
+  <img src="docs/images/drawing-on-canvas.png" alt="Drawing on the virtual canvas" width="500">
 </p>
 
 ## Advantages
