@@ -47,14 +47,6 @@ The project uses no touch surface, stylus, glove, or physical drawing tablet. Th
 | **deque** | Efficient storage of recent drawing coordinates |
 | **Windows Webcam** | Real-time marker and hand movement input |
 
-## System Architecture
-
-<p align="center">
-  <img src="docs/images/page-1.png" alt="General architecture diagram" width="850">
-</p>
-
-The application uses NumPy and OpenCV inside a Python program. It creates a live tracking frame, an HSV mask window, and a paint canvas. Marker movement is detected from the webcam and transformed into drawing points on the canvas.
-
 ## Installation
 
 ### Requirements
@@ -125,19 +117,6 @@ python main.py --save outputs/my-drawing.png
 
 If `--save` is not specified, drawings are stored at `outputs/drawing.png`.
 
-## Project Structure
-
-```text
-VAC/
-├── main.py                 # Application entry point and event loop
-├── config.py               # Canvas dimensions and HSV defaults
-├── requirements.txt        # Python dependencies
-├── README.md               # Project documentation
-├── docs/
-│   └── images/             # Images extracted from the project report
-├── .gitignore              # Files excluded from version control
-└── outputs/                # Saved drawings
-```
 
 ## Screenshots
 
@@ -146,7 +125,7 @@ VAC/
 The application creates separate paint and tracking windows with clear, blue, green, red, and yellow controls.
 
 <p align="center">
-  <img src="docs/images/page-7.png" alt="Canvas window creation" width="850">
+  <img src="docs/images/canvas-window.png" alt="Canvas window creation" width="500">
 </p>
 
 ### Object Detection
@@ -154,7 +133,7 @@ The application creates separate paint and tracking windows with clear, blue, gr
 The selected blue object is detected by the webcam and represented by the marker overlay.
 
 <p align="center">
-  <img src="docs/images/page-8.png" alt="Colored object detection" width="850">
+  <img src="docs/images/marker-detection.png" alt="Colored object detection" width="500">
 </p>
 
 ### Drawing on the Canvas
@@ -162,21 +141,8 @@ The selected blue object is detected by the webcam and represented by the marker
 Marker movement is captured and displayed in the paint window.
 
 <p align="center">
-  <img src="docs/images/page-9.png" alt="Drawing on the virtual canvas" width="850">
+  <img src="docs/images/drawing-on-canvas.png" alt="Drawing on the virtual canvas" width="500">
 </p>
-
-## Project Documentation
-
-The mini-project report includes the system design and UML models:
-
-| Diagram | Preview |
-|---|---|
-| **Architecture Diagram** | [Architecture](docs/images/page-1.png) |
-| **Data Flow Diagram** | [Data flow](docs/images/page-2.png) |
-| **Class Diagram** | [Class diagram](docs/images/page-3.png) |
-| **Use Case Diagram** | [Use case](docs/images/page-4.png) |
-| **Activity Diagram** | [Activity](docs/images/page-5.png) |
-| **Sequence Diagram** | [Sequence](docs/images/page-6.png) |
 
 ## Advantages
 
